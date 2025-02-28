@@ -46,3 +46,27 @@ API Gateway: Express.js o API Gateway de AWS.
 Desarrollar un Sistema de Gestión de Estudiantes y Notas que permita a los profesores registrar calificaciones de manera eficiente, a los estudiantes consultar su rendimiento académico en tiempo real y a los administradores generar reportes detallados sobre el desempeño estudiantil.
 
 El sistema garantizará seguridad, accesibilidad y facilidad de uso, optimizando los procesos académicos dentro de la institución educativa. Además, proporcionará herramientas analíticas para mejorar la toma de decisiones en la gestión del aprendizaje. 
+
+# Restricciones Tecnologicas #
+
+## Backend (Lógica del Sistema) ##
+Lenguaje: Python (con Flask o Django) 
+Base de Datos: PostgreSQL o MySQL (edición gratuita) 
+Autenticación: Flask-Login (Flask) o Django Auth (Django) 
+Historial de Accesos: Logging nativo de Python o una tabla específica en la BD.
+
+## Frontend (Interfaz de Usuario) ##
+HTML + CSS + JavaScript 
+Framework CSS: Tailwind CSS o Bootstrap 
+JS Framework (Opcional): React.js con Vite o Vue.js
+
+## Hosting y Despliegue ##
+Backend: Render.com (gratis para Flask/Django) o Railway.app.
+Base de Datos: ElephantSQL (PostgreSQL gratis) o PlanetScale (MySQL).
+Frontend: Vercel o Netlify (React/Vue).
+
+## Herramientas de Desarrollo y Colaboración ##
+Control de versiones: Git + GitHub.
+Entorno de Desarrollo: VS Code.
+Comunicacion: Teams o Discord.
+
