@@ -1,4 +1,4 @@
-** Comenzar a hacer  **
+** Comenzar a hacer **
 
 - Definir mejor los roles y responsabilidades dentro del equipo. 
 - Definir arquitectura, estructuras y patrones a utilizar 
