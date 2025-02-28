@@ -40,3 +40,9 @@ Tecnologías:
 Lenguaje Backend: Python (FastAPI, Django).
 Middleware de seguridad: JWT para autenticación.
 API Gateway: Express.js o API Gateway de AWS.
+
+# Objetivo Del Proyecto #
+
+Desarrollar un Sistema de Gestión de Estudiantes y Notas que permita a los profesores registrar calificaciones de manera eficiente, a los estudiantes consultar su rendimiento académico en tiempo real y a los administradores generar reportes detallados sobre el desempeño estudiantil.
+
+El sistema garantizará seguridad, accesibilidad y facilidad de uso, optimizando los procesos académicos dentro de la institución educativa. Además, proporcionará herramientas analíticas para mejorar la toma de decisiones en la gestión del aprendizaje. 
