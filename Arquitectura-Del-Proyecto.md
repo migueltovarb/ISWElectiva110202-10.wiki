@@ -58,7 +58,7 @@ Historial de Accesos: Logging nativo de Python o una tabla específica en la BD.
 ## Frontend (Interfaz de Usuario) ##
 HTML + CSS + JavaScript 
 Framework CSS: Tailwind CSS o Bootstrap 
-JS Framework (Opcional): React.js con Vite o Vue.js
+
 
 ## Hosting y Despliegue ##
 Backend: Render.com (gratis para Flask/Django) o Railway.app.
