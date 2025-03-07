@@ -24,6 +24,7 @@ Permitir el acceso desde múltiples dispositivos y navegadores.
 
 Diseñar la arquitectura del sistema para futuras expansiones sin afectar el código actual.
 Implementar estándares REST para facilitar integraciones con otras plataformas educativas.
+
 ****Cumplir con normativas educativas y de protección de datos****
 
 Asegurar que la plataforma cumpla con las regulaciones académicas vigentes.
