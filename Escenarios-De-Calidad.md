@@ -1,6 +1,164 @@
+---
+
+### **Escenarios de Calidad Completos**
+
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
 | 1 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Estudiante | Consulta de notas | Interfaz de usuario | Plataforma en producción con 300 usuarios simultáneos |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Visualización rápida de notas | Notas mostradas en menos de 2 segundos, incluso con 300 usuarios activos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 2 | < 5 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Administrador | Generación de informes de rendimiento | Interfaz de usuario | Plataforma en producción con grandes volúmenes de datos |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Generación rápida de informes | Informes generados en menos de 5 segundos, incluso con grandes volúmenes de datos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 3 | 99.9% | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Acceso al sistema | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Alta disponibilidad del sistema | Sistema disponible el 99.9% del tiempo |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 4 | < 1 hora | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Administrador | Recuperación del sistema en caso de fallo | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Recuperación rápida | Sistema recuperado en menos de 1 hora |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 5 | < 1 segundo | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Autenticación en el sistema | Interfaz de usuario | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Autenticación rápida y segura | Inicio de sesión en menos de 1 segundo, con acceso restringido a funciones según perfil |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 6 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Administrador | Encriptación de datos sensibles | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Encriptación eficiente | Datos sensibles encriptados en menos de 2 segundos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 7 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Desarrollador | Protección contra SQL Injection y XSS | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Prevención de vulnerabilidades | Ataques bloqueados en menos de 2 segundos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 8 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Acceso desde dispositivos móviles y navegadores modernos | Interfaz de usuario | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Compatibilidad garantizada | Interfaz funcional en menos de 2 segundos en móviles, tabletas y ordenadores |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 9 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Desarrollador | Integración con API REST | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Integración eficiente | Respuesta de API en menos de 2 segundos, siguiendo estándares REST |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 10 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Desarrollador | Modularidad del sistema | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Independencia de módulos | Cambios en un módulo no afectan a otros, con respuesta en menos de 2 segundos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 11 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Desarrollador | Documentación del código | Sistema | Plataforma en producción |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Código bien documentado | Acceso a documentación en menos de 2 segundos |
+
+---
+
+| ID | LATENCIA | VERSION |
+|-----|----------|---------|
+| 12 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -14,7 +172,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 2 | < 2 segundos | 1.0     |
+| 13 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -28,7 +186,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 3 | < 3 segundos | 1.0     |
+| 14 | < 3 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -42,7 +200,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 4 | < 2 segundos | 1.0     |
+| 15 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -56,7 +214,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 5 | < 2 segundos | 1.0     |
+| 16 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -70,7 +228,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 6 | < 3 segundos | 1.0     |
+| 17 | < 3 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -84,7 +242,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 7 | < 2 segundos | 1.0     |
+| 18 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -98,7 +256,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 8 | < 2 segundos | 1.0     |
+| 19 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -112,7 +270,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 9 | < 2 segundos | 1.0     |
+| 20 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -126,7 +284,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 10 | < 2 segundos | 1.0     |
+| 21 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -140,7 +298,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 11 | < 2 segundos | 1.0     |
+| 22 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -154,7 +312,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 12 | < 2 segundos | 1.0     |
+| 23 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -168,7 +326,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 13 | < 3 segundos | 1.0     |
+| 24 | < 3 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -182,7 +340,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 14 | < 2 segundos | 1.0     |
+| 25 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -196,7 +354,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 15 | < 2 segundos | 1.0     |
+| 26 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -210,7 +368,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 16 | < 2 segundos | 1.0     |
+| 27 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -224,7 +382,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 17 | < 2 segundos | 1.0     |
+| 28 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -238,7 +396,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 18 | < 2 segundos | 1.0     |
+| 29 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -250,10 +408,9 @@
 
 ---
 
-
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 19 | < 2 segundos | 1.0     |
+| 30 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -267,7 +424,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 20 | < 2 segundos | 1.0     |
+| 31 | < 2 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -281,7 +438,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 21 | < 3 segundos | 1.0     |
+| 32 | < 3 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -295,21 +452,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 22 | < 5 segundos | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Administrador | Generar informes de rendimiento | Interfaz de usuario | Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Generación rápida | Informes generados en menos de 5 segundos |
-
----
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 23 | < 5 segundos | 1.0     |
+| 33 | < 5 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -323,7 +466,7 @@
 
 | ID | LATENCIA | VERSION |
 |-----|----------|---------|
-| 24 | < 3 segundos | 1.0     |
+| 34 | < 3 segundos | 1.0     |
 
 | FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
 |------------------------|----------------------------------|--------------------------|----------------------------------|
@@ -332,61 +475,5 @@
 | RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
 |-------------------------------------------|--------------------------------------------------------|
 | Exportación rápida | Informes exportados en menos de 3 segundos |
-
----
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 25 | < 1 segundo | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario | Iniciar sesión en el sistema | Interfaz de usuario | Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Autenticación rápida | Inicio de sesión en menos de 1 segundo |
-
----
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 26 | < 2 segundos | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Administrador | Encriptación de datos sensibles | Sistema | Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Encriptación eficiente | Datos encriptados en menos de 2 segundos |
-
----
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 27 | < 2 segundos | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Usuario | Acceso simultáneo de 300 usuarios | Sistema | Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Escalabilidad garantizada | Respuesta en menos de 2 segundos con 300 usuarios |
-
----
-
-| ID | LATENCIA | VERSION |
-|-----|----------|---------|
-| 28 | < 1 hora | 1.0     |
-
-| FUENTE                 | ESTIMULO                           | ARTEFACTO                | AMBIENTE                          |
-|------------------------|----------------------------------|--------------------------|----------------------------------|
-| Administrador | Recuperación del sistema en caso de fallo | Sistema | Plataforma en producción |
-
-| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
-|-------------------------------------------|--------------------------------------------------------|
-| Recuperación rápida | Sistema recuperado en menos de 1 hora |
 
 ---
