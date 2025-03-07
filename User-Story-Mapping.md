@@ -1,1 +1,2 @@
-spring 1
+https://miro.com/welcomeonboard/OWwwOFJiQW96TTVwM2FGdmNqK3lmbVQ3RmY3a2cxMGw2c0sxQzdaLzVaNXRjYlBnUVhPbjRkaFl0a3hONjd0bXUzdm9oRnNiN3FNQ2g1M0hYcTd4KzZ5clBEMDZvQzBLK0xCaHZEU0x0aDl0SE82aTdkMFpsSllnWkJhdjJMNmxQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=527409100138
+![Sistema de Gestión de Estudiantes y Notas](https://github.com/user-attachments/assets/535dc3e0-5143-4494-9ea3-98bbdd47fba2)
