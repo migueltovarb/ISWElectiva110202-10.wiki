@@ -1,1 +1,1 @@
-![arbol_utilidad](https://github.com/user-attachments/assets/a6db31d2-66e9-4048-b566-2ba56f2ec4c7)
+![arbol de utilidad](https://github.com/user-attachments/assets/a515420d-6f02-458a-af26-be7b8f1e21fd)
