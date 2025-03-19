@@ -11,7 +11,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Zero100/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Zero100/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\,";
 	mso-displayed-thousand-separator:"\.";}
@@ -59,33 +58,28 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
 
 
-Categoría | ID | Requisito No Funcional
+
+
+Épica | IDENTIFICACIÓN | Requisito No Funcional
 -- | -- | --
-Seguridad | 1 | El sistema debe requerir autenticación y autorización para que solo profesores, estudiantes y administradores accedan a las funciones correspondientes.
-  | 2 | Los datos de calificaciones y cuentas de los usuarios deben almacenarse encriptados.
-  | 3 | El sistema debe protegerse contra ataques comunes como inyección SQL y XSS.
-Escalabilidad | 4 | El sistema debe ser capaz de manejar hasta 300 usuarios simultáneos sin degradación del rendimiento.
-  | 5 | La arquitectura del sistema debe permitir agregar nuevas funcionalidades o módulos sin alterar significativamente el diseño existente.
-Rendimiento | 6 | Las consultas de notas por parte de los estudiantes no deben exceder los 2 segundos en promedio, incluso durante picos de tráfico.
-  | 7 | Los informes generados por los administradores deben completarse en menos de 5 segundos para conjuntos de datos de hasta 1 millón de registros.
-Disponibilidad | 8 | El sistema debe garantizar una disponibilidad del 99.9% al año, con un tiempo de inactividad planificado de no más de 3 horas al mes para mantenimiento.
-  | 9 | Soporte para recuperación en caso de fallos, con un tiempo máximo de recuperación de 1 hora.
-Usabilidad | 10 | La interfaz debe ser intuitiva y fácil de usar tanto para profesores como para estudiantes y administradores.
-  | 11 | El sistema debe ser compatible con dispositivos móviles y navegadores web modernos.
-Compatibilidad | 12 | El sistema debe ser multiplataforma, compatible con navegadores como Chrome, Firefox, Edge y Safari.
-  | 13 | Compatible con dispositivos móviles, tabletas y ordenadores de escritorio.
-  | 14 | La API debe seguir los estándares REST para facilitar las integraciones con otros sistemas.
-Mantenimiento | 15 | El código fuente del sistema debe estar documentado para facilitar futuras modificaciones.
-  | 16 | El sistema debe estar estructurado en módulos independientes para que los cambios en una funcionalidad no afecten a los demás.
+Usabilidad | RNF1 | Interfaz intuitiva y fácil de usar.
+  | RNF2 | Accesibilidad desde dispositivos móviles y de escritorio.
+Rendimiento | RNF3 | Manejo de múltiples usuarios simultáneamente.
+  | RNF4 | Tiempos de respuesta rápidos para consultas y actualizaciones.
+Seguridad | RNF5 | Protección de datos contra accesos no autorizados.
+  | RNF6 | Cumplimiento con regulaciones básicas de privacidad.
+Escalabilidad | RNF7 | Capacidad para manejar un aumento en el número de usuarios y datos.
+Mantenimiento | RNF8 | Código modular y documentado para facilitar las actualizaciones.
+Disponibilidad | RNF9 | Disponibilidad durante las horas de operación de la institución.
+  | RNF10 | Tiempo de inactividad mínimo.
 
 
 
 </body>
-
 </html>
