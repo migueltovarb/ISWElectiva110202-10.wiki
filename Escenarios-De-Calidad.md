@@ -48,7 +48,7 @@
 
 | **ID** | **LATENCIA** | **VERSIÓN** |
 |--------|--------------|-------------|
-| RNF4   | < 2 segundos | 1.0         |
+| RNF4   | < 3 segundos | 1.0         |
 
 | **FUENTE** | **ESTÍMULO** | **ARTEFACTO** | **AMBIENTE** |
 |------------|---------------|---------------|--------------|
@@ -56,7 +56,7 @@
 
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 |---------------|-------------------------|
-| Tiempos de respuesta rápidos | Las calificaciones se muestran en menos de 2 segundos. |
+| Tiempos de respuesta rápidos | Las calificaciones se muestran en menos de 3 segundos. |
 
 ---
 
@@ -102,7 +102,7 @@
 
 | **RESPUESTA** | **MEDIDA DE RESPUESTA** |
 |---------------|-------------------------|
-| Capacidad para manejar crecimiento | El sistema puede manejar hasta 100 usuarios simultáneos sin degradación del rendimiento. |
+| Capacidad para manejar crecimiento | El sistema puede manejar hasta 60 usuarios simultáneos sin degradación del rendimiento. |
 
 ---
 
