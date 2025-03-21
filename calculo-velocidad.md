@@ -1,0 +1,1 @@
+https://campusuccedu-my.sharepoint.com/:x:/r/personal/diego_ceronsan_campusucc_edu_co/Documents/[Calculo-velocidad.xlsx](https://campusuccedu-my.sharepoint.com/:x:/r/personal/diego_ceronsan_campusucc_edu_co/Documents/Calculo-velocidad.xlsx?d=w88cf8b7858d14e7c9d6fdbcab4f10eb6&csf=1&web=1&e=42DQZM)?d=w88cf8b7858d14e7c9d6fdbcab4f10eb6&csf=1&web=1&e=42DQZM
