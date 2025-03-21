@@ -1,6 +1,6 @@
 Welcome to the ISWElectiva110202-10 wiki!
 
-**Sistema de Gestión de Estudiantes y Notas**
+## **Sistema de Gestión de Estudiantes y Notas**
 Una institución educativa requiere un sistema para que los profesores registren calificaciones, los estudiantes consulten sus notas y los administradores generen reportes de rendimiento académico.
 
 | **ID Story** | **Description**                              | **URL en Git**         |
