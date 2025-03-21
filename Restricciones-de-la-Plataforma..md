@@ -2,11 +2,11 @@
 
 ## Usabilidad  
 - **Interfaz intuitiva**: Diseño simple y claro, evitando elementos innecesarios.  
-- **Compatible con móviles y escritorio**: Uso de diseño responsivo con **CSS flexbox, grid y media queries**.  
+- **Compatible con móviles y escritorio**: Uso de diseño responsivo con **CSS flexbox y tailwind, grid y media queries**.  
 
 ## Rendimiento  
 - **Soporte para 60 usuarios simultáneos**: Optimizar consultas a la base de datos y usar caché.  
-- **Tiempo de respuesta menor a 2 segundos**: Paginación de datos, carga asíncrona y código optimizado.  
+- **Tiempo de respuesta menor a 3 segundos**: Paginación de datos, carga asíncrona y código optimizado.  
 
 ## Seguridad  
 - **Protección contra accesos no autorizados**: Uso de **JWT o OAuth**, cifrado de contraseñas y HTTPS.  
