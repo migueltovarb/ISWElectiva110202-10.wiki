@@ -1,33 +1,19 @@
-****Capacidad de usuarios simultáneos****
+<html>
+<body>
+<!--StartFragment-->
+Épica | IDENTIFICACIÓN | Requisito No Funcional
+-- | -- | --
+Usabilidad | RNF1 | Interfaz intuitiva y fácil de usar.
+  | RNF2 | Accesibilidad desde dispositivos móviles y de escritorio.
+Rendimiento | RNF3 | Manejo de múltiples usuarios simultáneamente.
+  | RNF4 | Tiempos de respuesta rápidos para consultas y actualizaciones.
+Seguridad | RNF5 | Protección de datos contra accesos no autorizados.
+  | RNF6 | Cumplimiento con regulaciones básicas de privacidad.
+Escalabilidad | RNF7 | Capacidad para manejar un aumento en el número de usuarios y datos.
+Mantenimiento | RNF8 | Código modular y documentado para facilitar las actualizaciones.
+Disponibilidad | RNF9 | Disponibilidad durante las horas de operación de la institución.
+  | RNF10 | Tiempo de inactividad mínimo.
 
-El sistema debe manejar hasta 300 usuarios simultáneos sin pérdida de rendimiento.
-
-****Tiempo de respuesta****
-
-La consulta de notas debe tardar menos de 2 segundos .
-La generación de informes de rendimiento debe tardar menos de 5 segundos incluso con grandes volúmenes de datos.
-****Disponibilidad del sistema****
-
-Debe estar disponible el 99,9% del tiempo .
-En caso de fallos, la recuperación debe tardar menos de 1 hora .
-
-****Seguridad de la información****
-
-La autenticación debe garantizar que cada usuario acceda solo a sus funciones.
-Los datos sensibles como calificaciones y cuentas de usuario deben almacenarse encriptados .
-Se deben implementar medidas contra la inyección SQL y ataques XSS .
-
-****Compatibilidad****
-
-Debe funcionar en dispositivos móviles, tabletas y ordenadores .
-Debe ser compatible con los navegadores modernos .
-
-****Arquitectura y escalabilidad****
-
-La plataforma debe seguir una arquitectura modular y extensible para permitir futuras expansiones sin afectar el código existente.
-La API debe seguir los estándares REST para facilitar la integración con otros sistemas educativos.
-
-****Mantenimiento y documentación****
-
-El código debe estar bien documentado para facilitar futuras modificaciones.
-Cada módulo del sistema debe ser independiente , evitando dependencias innecesarias entre funcionalidades.
+<!--EndFragment-->
+</body>
+</html>
