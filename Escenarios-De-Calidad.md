@@ -301,3 +301,157 @@
 | Recuperación exitosa | Proceso completado en menos de 5 segundos |
 
 ---
+
+---
+
+### **Usabilidad**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF1 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Interacción con la plataforma | Interfaz de usuario | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Interfaz intuitiva y fácil de usar | Satisfacción del usuario medida mediante encuestas (mínimo 90% de aprobación) |
+
+---
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF2 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Acceso desde diferentes dispositivos | Interfaz de usuario | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Accesibilidad desde móviles y escritorio | Compatibilidad con navegadores y dispositivos principales (Chrome, Firefox, iOS, Android) |
+
+---
+
+### **Rendimiento**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF3 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Sistema | Manejo de múltiples usuarios | Servidor | Plataforma con 60 usuarios simultáneos |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Manejo de múltiples usuarios | Sistema estable con 60 usuarios activos simultáneamente |
+
+---
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF4 | < 2 segundos | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Consultas y actualizaciones | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Tiempos de respuesta rápidos | Consultas y actualizaciones completadas en menos de 2 segundos |
+
+---
+
+### **Seguridad**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF5 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Sistema | Protección de datos | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Protección de datos | Implementación de autenticación y cifrado de datos |
+
+---
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF6 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Sistema | Cumplimiento de regulaciones | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Cumplimiento con regulaciones de privacidad | Aplicación de políticas de privacidad y protección de datos |
+
+---
+
+### **Escalabilidad**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF7 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Sistema | Aumento de usuarios y datos | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Capacidad para manejar crecimiento | Sistema capaz de escalar a 100 usuarios sin degradación del rendimiento |
+
+---
+
+### **Mantenimiento**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF8 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Desarrollador | Actualizaciones y mantenimiento | Código | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Código modular y documentado | Facilidad para realizar actualizaciones y correcciones |
+
+---
+
+### **Disponibilidad**
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF9 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Disponibilidad del sistema | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Disponibilidad durante horas de operación | Sistema disponible el 99% del tiempo durante horas de operación |
+
+---
+
+| ID | LATENCIA | VERSIÓN |
+|-----|----------|---------|
+| RNF10 | - | 1.0     |
+
+| FUENTE                 | ESTÍMULO                           | ARTEFACTO                | AMBIENTE                          |
+|------------------------|----------------------------------|--------------------------|----------------------------------|
+| Usuario | Tiempo de inactividad | Servidor | Plataforma con 60 usuarios |
+
+| RESPUESTA                                  | MEDIDA DE RESPUESTA                                      |
+|-------------------------------------------|--------------------------------------------------------|
+| Tiempo de inactividad mínimo | Tiempo de inactividad no superior a 1 hora al mes |
+
+---
