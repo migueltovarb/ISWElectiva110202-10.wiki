@@ -1,5 +1,3 @@
-### Escenarios de Calidad
-
 | **ID** | **Requisito No Funcional** | **Escenario** | **Medida de Calidad** |
 |--------|----------------------------|---------------|-----------------------|
 | **RNF1** | Interfaz intuitiva y fácil de usar. | Un profesor ingresa al sistema para registrar calificaciones. La interfaz le muestra opciones claras y un flujo de trabajo sencillo. | El profesor puede completar la tarea en menos de 5 minutos sin necesidad de capacitación adicional. |
