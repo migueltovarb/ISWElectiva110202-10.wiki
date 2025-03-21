@@ -4,7 +4,7 @@ Una institución educativa requiere un sistema para que los profesores registren
 | **ID Story** | **Description**                              | **URL en Git**         |
 |--------------|----------------------------------------------|------------------------|
 | HU001        | Registro de calificaciones de estudiantes    | https://github.com/migueltovarb/ISWElectiva110202-10/issues/49            |
-| HU002        | Edición de calificaciones existentes         | [[Enlace](#)](https://github.com/migueltovarb/ISWElectiva110202-10/issues/50            |
+| HU002        | Edición de calificaciones existentes         | https://github.com/migueltovarb/ISWElectiva110202-10/issues/50            |
 | HU003        | Eliminación de calificaciones                | https://github.com/migueltovarb/ISWElectiva110202-10/issues/51            |
 | HU004        | Visualización de calificaciones por profesores |    https://github.com/migueltovarb/ISWElectiva110202-10/issues/52        |
 | HU005        | Visualización de calificaciones por estudiantes |     https://github.com/migueltovarb/ISWElectiva110202-10/issues/53       |
