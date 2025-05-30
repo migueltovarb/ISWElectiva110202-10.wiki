@@ -70,24 +70,16 @@ td
 Gestión de Calificaciones | RF1 | Registro de calificaciones de estudiantes.
   | RF2 | Actualización de actualizaciones existentes.
   | RF3 | Registro de diferentes tipos de evaluaciones (exámenes, tareas, proyectos).
-  | RF4 | Establecimiento de ponderaciones para evaluaciones.
-  | RF5 | Recepción de recordatorios sobre fechas límite para entrega de calificaciones.
-  | RF6 | Recepción de notificaciones sobre cambios en el calendario académico.
-Consulta de Notas | RF7 | Visualización de calificaciones en tiempo real.
+Consulta de Notas 
   | RF8 | Acceso al historial completo de calificaciones por período.
-  | RF9 | Verificación de promedios actuales y acumulados.
-  | RF10 | Recepción de notificaciones cuando se publican nuevas calificaciones.
-  | RF11 | Recepción de alertas sobre evaluaciones próximas.
 Gestión Académica | RF12 | Generación de informes de rendimiento académico individual y grupal.
   | RF13 | Creación de estadísticas (promedios, desviaciones estándar, porcentajes).
-  | RF14 | Exportación de informes en diferentes formatos (PDF, Excel).
   | RF15 | Análisis de tendencias de rendimiento a lo largo del tiempo.
-  | RF16 | Administración de usuarios (crear, modificar, desactivar).
   | RF17 | Configuración de períodos académicos y fechas importantes.
   | RF18 | Gestión de asignaturas y programas académicos.
 Autenticación y seguridad | RF19 | Autenticación mediante credenciales únicas.
   | RF20 | Autorización basada en roles (profesor, estudiante, administrador).
-  | RF21 | Recuperación de contraseñas mediante verificación.
+  | RF21 | Recuperación de contraseñas mediante pregunta de seguridad.
 </div>
 <!--EndFragment-->
 </body>
