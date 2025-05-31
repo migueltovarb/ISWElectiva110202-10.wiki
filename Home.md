@@ -12,6 +12,6 @@ Una institución educativa requiere un sistema para que los profesores registren
 | HU005        | Visualización de calificaciones por estudiantes |     https://github.com/migueltovarb/ISWElectiva110202-10/issues/53       |
 | HU006        | Acceso al historial completo de calificaciones por estudiantes |      https://github.com/migueltovarb/ISWElectiva110202-10/issues/54      
 | HU007        | Generación de informes de rendimiento académico |   https://github.com/migueltovarb/ISWElectiva110202-10/issues/55        |
-| HU009        | Autenticación mediante credenciales únicas   |     https://github.com/migueltovarb/ISWElectiva110202-10/issues/57      |
+| HU008        | Autenticación mediante credenciales únicas   |     https://github.com/migueltovarb/ISWElectiva110202-10/issues/57      |
 | HU009        | Autorización basada en roles                 |     https://github.com/migueltovarb/ISWElectiva110202-10/issues/58        |
 | HU010        | Recuperación de contraseñas mediante verificación |      https://github.com/migueltovarb/ISWElectiva110202-10/issues/59       |
